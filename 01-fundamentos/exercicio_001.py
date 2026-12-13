@@ -7,11 +7,10 @@ Tema: Saída de dados
 Linguagem: Python
 
 Problema:
-Escreva um programa que apresente o seu nome,
-idade e objectivo nesta jornada de aprendizagem.
+Leia dois números e apresente a soma.
 
 Entrada:
-Não necessita de entrada do utilizador.
+Necessita de entrada do utilizador.
 
 Saída:
 Nome, idade e objectivo.
