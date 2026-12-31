@@ -57,7 +57,7 @@ Cada exercício será desenvolvido seguindo estas etapas:
 O progresso será actualizado à medida que os desafios forem resolvidos.
 
 **Total de desafios:** 500  
-**Concluídos:** 1/500  
+**Concluídos:** 26/500  
 **Em andamento:** 499
 
 ## Autor
